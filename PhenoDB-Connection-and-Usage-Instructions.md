@@ -128,7 +128,7 @@ dbutil$selectExportData(
   instanceCode = "2022",
   assessmentCode = "covidcnsdem",
   assessmentVersionCode = "1",
-  #assessmentItemCodeList = c("dateofbirth","dobage","ethnocorigin")
+  assessmentItemCodeList = c("dateofbirth","dobage","ethnocorigin")
   )
 View(dbutil$exportDataDf) #The extraction will be in dbutil$exportDataDf
 ```
