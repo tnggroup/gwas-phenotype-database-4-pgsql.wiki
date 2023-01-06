@@ -69,8 +69,19 @@ WHERE ci.assessment_code = 'covidcnsdem'
 
 ### Extracting cohort data
 The function coh.create_current_assessment_item_variable_tview stores a selection of cohort data in the temporary view t_export_data.
+Example: simple selection of specified items from the demographics questionnaire:
+```
+SELECT * FROM coh.create_current_assessment_item_variable_tview(
+	cohort_code => 'covidcns',
+	instance_code => '2022',
+	assessment_code => 'covidcnsdem',
+	assessment_version_code => '1',
+	assessment_item_code => ARRAY['dateofbirth','dobage','ethnicorigin']
+	);
+SELECT * FROM t_export_data;
+```
 
-Example: extract selected items from the demographics questionnaire into a temporary table named mydem:
+Example: select specified items from the demographics questionnaire into a temporary table named mydem (think of this as an object or variable in another programming language):
 ```
 SELECT * FROM coh.create_current_assessment_item_variable_tview(
 	cohort_code => 'covidcns',
