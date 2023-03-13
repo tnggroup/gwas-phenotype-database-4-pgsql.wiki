@@ -4,13 +4,11 @@ The [COVID-CNS project](https://www.liverpool.ac.uk/covid-clinical-neuroscience-
 
 Host:
 `postgresql-cluster.cluster-cjghupwohy3q.eu-west-2.rds.amazonaws.com`
-
 Port:
 `5432`
 
 SSH tunnel:
 `vpn.bredcap.org.uk`
-
 Port:
 `22`
 
