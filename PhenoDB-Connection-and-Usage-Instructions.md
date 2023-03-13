@@ -73,7 +73,7 @@ Example: simple selection of specified items from the demographics questionnaire
 ```
 SELECT * FROM coh.create_current_assessment_item_variable_tview(
 	cohort_code => 'covidcns',
-	instance_code => '2022',
+	instance_code => '2023',
 	assessment_code => 'covidcnsdem',
 	assessment_version_code => '1',
 	assessment_item_code => ARRAY['dateofbirth','dobage','ethnicorigin']
@@ -85,7 +85,7 @@ Example: select specified items from the demographics questionnaire into a tempo
 ```
 SELECT * FROM coh.create_current_assessment_item_variable_tview(
 	cohort_code => 'covidcns',
-	instance_code => '2022',
+	instance_code => '2023',
 	assessment_code => 'covidcnsdem',
 	assessment_version_code => '1',
 	assessment_item_code => ARRAY['dateofbirth','dobage','ethnicorigin']
@@ -97,7 +97,7 @@ Example: extract more data from the PHQ-9 questionnaire and store in the myphq9 
 ```
 SELECT * FROM coh.create_current_assessment_item_variable_tview(
 	cohort_code => 'covidcns',
-	instance_code => '2022',
+	instance_code => '2023',
 	assessment_code => 'phq9',
 	assessment_version_code => '1'
 	);
@@ -136,7 +136,7 @@ dbutil <- pgDatabaseUtilityClass(host=cinfo$host, dbname=cinfo$dbname, user=cinf
 
 dbutil$selectExportData(
   cohortCode = "covidcns",
-  instanceCode = "2022",
+  instanceCode = "2023",
   assessmentCode = "covidcnsdem",
   assessmentVersionCode = "1",
   assessmentItemCodeList = c("dateofbirth","dobage","ethnocorigin")
