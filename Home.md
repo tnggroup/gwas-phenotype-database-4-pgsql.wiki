@@ -14,4 +14,4 @@ Port:
 
 The first step in using the database should be [connecting to the database](https://github.com/tnggroup/gwas-phenotype-database-4-pgsql/wiki/1.-PhenoDB-Connection-and-Usage-Instructions)
 
-Database quick overview slides from COVID-CNS meeting 2024.02 ([Download](https://github.com/tnggroup/gwas-phenotype-database-4-pgsql/blob/main/documentation/202402.PhenoDB%20quick%20overview.pptx)).
+Database quick overview slides from COVID-CNS meeting 2024.02 ([Download](https://github.com/tnggroup/gwas-phenotype-database-4-pgsql/raw/main/documentation/202402.PhenoDB%20quick%20overview.pptx)).
